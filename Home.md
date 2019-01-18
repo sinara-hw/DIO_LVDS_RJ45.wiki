@@ -1,6 +1,6 @@
 DIO_RJ45 is an extension module supplying 16 LVDS pairs via 4 front-panel RJ45 connectors. This board connects to up to two EEM headers but single-header operation is also possible, with limited number of 8 IOs.
 
-Each RJ45 supplies 4 3V3 LVCMOS DIOs. The direction (input/output) is individually selectable for each signal via I2C or on-board switches. Outputs are intended to drive 100Ohm loads (LVDS is short-circuit protected), inputs are 100Ohm terminated. 
+Each RJ45 supplies 4 LVDS DIOs. The direction (input/output) is individually selectable for each signal via I2C or on-board switches. Outputs are intended to drive 100Ohm loads (LVDS is short-circuit protected), inputs are 100Ohm terminated. 
 The connectors dedicate all 8 pins to LVDS signals, ground is on the connector shield so ** only shielded Ethernet cat 6 **  shielded cables are allowed.
 Maximum verified operating frequency is 150MHz due to TTL generator limitation. IO buffers used in the design permit operation with much higher frequency.
 
