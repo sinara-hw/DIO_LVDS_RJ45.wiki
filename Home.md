@@ -1,4 +1,10 @@
+# DIO RJ45
+
+High speed 4x RJ45 with quad LVDS each
+
 Design files (schematics, PCB layouts, BOMs) can be found at [DIO_RJ45/Releases](https://github.com/sinara-hw/DIO_RJ45/releases).
+
+## Overview
 
 DIO_RJ45 is an extension module supplying 16 LVDS pairs via 4 front-panel RJ45 connectors. This board connects to up to two EEM headers but single-header operation is also possible, with limited number of 8 IOs.
 
