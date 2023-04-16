@@ -1,4 +1,4 @@
-# DIO RJ45
+# DIO LVDS RJ45
 
 High speed 4x RJ45 with quad LVDS each
 
